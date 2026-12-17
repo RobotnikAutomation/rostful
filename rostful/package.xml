@@ -1,6 +1,6 @@
 <package format="3">
   <name>rostful</name>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <description>
       REST API for ROS
   </description>
@@ -27,7 +27,7 @@
   <exec_depend>rcomponent</exec_depend>
 
   <!-- these dependencies are only for testing -->
-  <exec_depend>python-yaml</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
   <build_depend>rostest</build_depend>
   <test_depend>rosunit</test_depend>
 
